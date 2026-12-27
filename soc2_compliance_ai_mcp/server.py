@@ -296,7 +296,7 @@ def assess_trust_principles(
     principles_in_scope: Optional[list[str]] = None,
     controls_implemented: Optional[dict[str, list[str]]] = None,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Audit an AI system against the 5 SOC 2 Trust Service Criteria: Security
     (Common Criteria), Availability, Processing Integrity, Confidentiality,
     and Privacy. Returns compliance status per principle with AI-specific findings.
@@ -408,7 +408,7 @@ def control_gap_analysis(
     target_type: str = "type2",
     principles_in_scope: Optional[list[str]] = None,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Gap analysis against SOC 2 controls. Compares implemented controls to
     required criteria and produces a prioritized remediation plan.
 
@@ -536,7 +536,7 @@ def generate_control_matrix(
     principles_in_scope: Optional[list[str]] = None,
     include_evidence: bool = True,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Generate a SOC 2 control matrix with control objectives, criteria,
     control activities, and evidence requirements. Suitable for auditor
     preparation and internal control documentation.
@@ -655,7 +655,7 @@ def risk_assessment(
     known_risks: Optional[list[str]] = None,
     ai_specific: bool = True,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """SOC 2 risk assessment per AICPA guidelines. Identifies risks to Trust
     Service Criteria, assesses likelihood and impact, and maps to specific
     SOC 2 control requirements.
@@ -782,7 +782,7 @@ def crosswalk_to_iso27001(
     soc2_series: Optional[list[str]] = None,
     focus_principle: str = "all",
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """Map SOC 2 controls to ISO 27001 Annex A controls. Shows how SOC 2
     compliance overlaps with ISO 27001 certification requirements, enabling
     organizations pursuing dual compliance to identify shared controls.
@@ -865,7 +865,7 @@ def readiness_checklist(
     ai_system: bool = True,
     current_certifications: Optional[list[str]] = None,
     caller: str = "anonymous",
-    tier: str = "free", api_key: str = "") -> str:
+    tier: str = "free", api_key: str = "") -> dict:
     """SOC 2 Type I/II readiness assessment. Generates a comprehensive
     pre-audit checklist with timeline, resource requirements, and
     AI-specific considerations.
